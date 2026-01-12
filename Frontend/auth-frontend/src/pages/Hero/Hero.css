@@ -1,0 +1,79 @@
+.not-loggedin {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20%;
+    color: brown;
+    font-weight: 700;
+    font-size: 30px;
+}
+body{
+    background: linear-gradient(to right, lightblue,lightpink);
+}
+form{
+    display: flex;
+    margin-top: 10%;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+}
+form input {
+    margin-left: 20px;
+    padding: 9px;
+    border-radius: 8px;
+    border: none;
+    width: 200px;
+}
+form label{
+    font-size: 22px;
+}
+form button{
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    background-color: rgb(18, 231, 18);
+}
+.form{
+    position: fixed;
+     color: white;
+     top: 0;
+     z-index: 999;
+     height: 100vh;
+     width: 100%;
+     justify-content: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.5);
+      
+}
+.form-content{
+    width: 400px;
+    border: 5px solid black;
+    padding: 30px 40px;
+    font-size: 20px;
+    font-weight: 700;
+    background-color: black;
+    border-radius: 25px;
+}
+.form-content div{
+    text-align: center;
+}
+.form-content-option{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.form-content button{
+    width: 100px;
+    margin-top: 150px;
+}
+.warning{
+    color: brown;
+  margin-top: 20px;
+  font-size: 16px;
+  font-style: italic;
+}

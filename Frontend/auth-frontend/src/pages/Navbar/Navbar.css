@@ -1,0 +1,115 @@
+/* Navbar basic styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #121212;
+  color: #fff;
+}
+
+.navbar-logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar-links li {
+  cursor: pointer;
+}
+
+.navbar-buttons button {
+  margin-left: 1rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  background-color: #6c63ff;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.2s;
+}
+
+.navbar-buttons button:hover {
+  background-color: #574fd6;
+}
+
+/* Overlay effect for popup */
+.popup {
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); 
+  display: flex;
+  justify-content: center;
+  align-items: center;     
+  z-index: 1000;      
+}
+
+/* The form inside the popup */
+.popup .form {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  color: black;
+  height: 400px;
+  width: 280px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  position: relative;
+  animation: fadeIn 0.3s ease-in-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.popup .go-back {
+  cursor: pointer;
+  color: red;
+  margin-top: 5px;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+/* Highlight clickable span */
+.popup .question span {
+  color: #007BFF;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+/* Input fields */
+.popup input {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+/* Buttons */
+.popup button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background-color: #007BFF;
+  color: #fff;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.popup button:hover {
+  background-color: #0056b3;
+}
