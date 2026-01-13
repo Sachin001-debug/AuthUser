@@ -1,8 +1,12 @@
 import mongoose from "mongoose";
+import dotenv from 'dotenv'
 
+dotenv.config();
+
+const dbUrl = process.env.DB_URL;
 const connecctDb = async ()=>{
    try{
-    await mongoose.connect("mongodb+srv://greatstack:sachin787898@cluster0.galtapk.mongodb.net/");
+    await mongoose.connect(dbUrl);
     console.log("Db connected!!")
    }catch (error) {
     console.error("MongoDB connection failed:", error.message);

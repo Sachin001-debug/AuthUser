@@ -8,7 +8,7 @@ import updateRouter from "./Router/userUpdateRoute.js";
 dotenv.config();
 
 const app = express();
-const PORT = 4000;
+const port = process.env.PORT;
 
 // ✅ MIDDLEWARES
 app.use(cors()); 
@@ -24,6 +24,6 @@ app.get("/", (req, res) => {
   res.json({ success: true, message: "Server Started!!" });
 });
 
-app.listen(PORT, () => {
-  console.log(`Server running on http://localhost:${PORT}`);
+app.listen(port, () => {
+  console.log(`Server running on http://localhost:${port}`);
 });

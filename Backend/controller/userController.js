@@ -53,7 +53,9 @@ const registerUser = async (req, res) => {
     if (userExists) {
       return res.json({ success: false, message: "User Already Exists" });
     }
-
+        if(password.length<8){
+            return res.json({ success: false, message: "must be greater than 8 digit" });
+        }
     const salt = await bcrypt.genSalt(10);
     const hashedPassword = await bcrypt.hash(password, salt);
 

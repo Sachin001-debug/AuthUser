@@ -11,7 +11,8 @@ const Navbar = ({ isLoggedIn, setIsLoggedIn }) => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
 
-  const backendUrl = "http://localhost:4000/api/user";
+  const backendUrl = `${import.meta.env.VITE_API_URL}/api/user`;
+
   const navigate = useNavigate();
 
   // Open login/signup popup
@@ -63,7 +64,7 @@ const Navbar = ({ isLoggedIn, setIsLoggedIn }) => {
         setEmail("");
         setPassword("");
         closeForm();
-        navigate("/logged"); // redirect to Hero page after login
+        navigate("/logged"); 
       } else {
         alert(res.data.message);
       }
@@ -77,7 +78,7 @@ const Navbar = ({ isLoggedIn, setIsLoggedIn }) => {
   const handleLogout = () => {
     setIsLoggedIn(false);
     localStorage.removeItem("token");
-    navigate("/signup"); // redirect to signup page after logout
+    navigate("/signup"); 
   };
 
   return (

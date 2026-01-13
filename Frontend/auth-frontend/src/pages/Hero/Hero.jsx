@@ -6,7 +6,9 @@ import { ToastContainer, toast } from "react-toastify";
 import 'react-toastify/dist/ReactToastify.css';
 
 const Hero = ({ isLoggedIn }) => {
-  const API = "http://localhost:4000/api/user/update";
+   
+  const API = `${import.meta.env.VITE_API_URL}/api/user/update`;
+
 
   const token = localStorage.getItem("token");
 
